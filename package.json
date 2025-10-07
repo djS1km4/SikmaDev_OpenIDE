@@ -1,0 +1,73 @@
+{
+  "name": "sikma-dev-ide-2025",
+  "displayName": "SIKMA DEV IDE 2025",
+  "description": "SIKMA DEV IDE 2025 es un agente de desarrollo autónomo impulsado por IA que se integra directamente en VS Code para potenciar tu flujo de trabajo.",
+  "version": "1.0.0",
+  "publisher": "sikma-ai",
+  "homepage": "https://github.com/djS1km4/SikmaDev_OpenIDE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djS1km4/SikmaDev_OpenIDE.git"
+  },
+  "bugs": {
+    "url": "https://github.com/djS1km4/SikmaDev_OpenIDE/issues"
+  },
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Other",
+    "Machine Learning",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "ai",
+    "agent",
+    "ide",
+    "development",
+    "autonomous"
+  ],
+  "activationEvents": [
+    "onView:sikma-dev-ide-2025.view"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "sikma-dev-ide-2025-container",
+          "title": "SIKMA DEV IDE",
+          "icon": "images/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "sikma-dev-ide-2025-container": [
+        {
+          "id": "sikma-dev-ide-2025.view",
+          "name": "Agent"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "vscode-test",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.104.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@typescript-eslint/eslint-plugin": "^8.45.0",
+    "@typescript-eslint/parser": "^8.45.0",
+    "eslint": "^9.36.0",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2",
+    "vsce": "^2.15.0"
+  }
+}
